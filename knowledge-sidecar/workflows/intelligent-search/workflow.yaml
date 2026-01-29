@@ -1,0 +1,21 @@
+# 智能知识检索工作流 - BMAD 配置文件
+name: 智能检索
+description: 通过9步推理从POE2知识库精准检索信息,支持模块路由、向量搜索、章节分析
+version: 2.0.0
+author: BMad
+
+# 路径配置
+workflow_path: '{project-root}/knowledge-sidecar/workflows/intelligent-search'
+instructions: '{workflow_path}/instructions.md'
+template: '{workflow_path}/template.md'
+
+# 固定参数
+game: '流放之路2'
+
+# 输出配置 (无状态设计,不保存输出文件)
+output_mode: 'direct_return'  # 直接返回Markdown,不保存文件
+
+# Web Bundle配置 (可选)
+web_bundle:
+  enabled: false
+  description: '智能知识检索工作流 - 独立可执行版本'

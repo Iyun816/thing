@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git remote add origin https://github.com/Iyun816/thing.git)",
+      "Bash(git add -A)"
+    ]
+  }
+}

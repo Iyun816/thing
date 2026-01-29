@@ -1,0 +1,17 @@
+{
+  "api": {
+    "base_url": "https://graph.emrpg.com",
+    "timeout": 10,
+    "game": "poe2"
+  },
+  "cache": {
+    "enabled": true,
+    "communique_ttl": 3600,
+    "update_notice_ttl": 14400,
+    "guides_ttl": 86400
+  },
+  "game": {
+    "name": "POE2",
+    "full_name": "流放之路2 (Path of Exile 2)"
+  }
+}

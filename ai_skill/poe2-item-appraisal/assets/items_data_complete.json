@@ -1,0 +1,1331 @@
+{
+  "update_date": "2025-12-05",
+  "data_source": "https://poe2scout.com/",
+  "total": 325,
+  "grades": {
+    "SSS": {
+      "count": 32,
+      "description": "极品传奇（100崇高石以上)",
+      "items": [
+        {
+          "name": "憤恨飾帶 寬大腰帶",
+          "image": "https://poe2ggg.com/picture/gnashingsash.png"
+        },
+        {
+          "name": "終焉烈焰\n香爐聖物",
+          "image": "https://poe2ggg.com/picture/relicunique4x1.png"
+        },
+        {
+          "name": "死亡之聲 華麗護手",
+          "image": "https://poe2ggg.com/picture/deatharticulated.png"
+        },
+        {
+          "name": "時空之物\n絲質之袍",
+          "image": "https://poe2ggg.com/picture/pilgrimsimage.png"
+        },
+        {
+          "name": "奧爾羅斯的決心\n終極生命藥劑",
+          "image": "https://poe2ggg.com/picture/olrothsresolve.png"
+        },
+        {
+          "name": "Palm of the Dreamer Shrine Sceptre",
+          "image": "https://poe2ggg.com/picture/openpalmofthedreamer.webp"
+        },
+        {
+          "name": "獵首\n重革腰帶",
+          "image": "https://poe2ggg.com/picture/headhunter.png"
+        },
+        {
+          "name": "儀式通道 黃金護符",
+          "image": "https://poe2ggg.com/picture/goldenuniquecharm.png"
+        },
+        {
+          "name": "朝气之灵\n鑽石",
+          "image": "https://poe2ggg.com/picture/trialmasterjewel.webp"
+        },
+        {
+          "name": "爆發腐蝕 潛能之戒",
+          "image": "https://poe2ggg.com/picture/burstingdecay.png"
+        },
+        {
+          "name": "絕望的同盟\n器皿聖物",
+          "image": "https://poe2ggg.com/picture/relicunique1x4.png"
+        },
+        {
+          "name": "卡蘭德之觸\n戒指",
+          "image": "https://poe2ggg.com/picture/mirrorring.png"
+        },
+        {
+          "name": "原罪\n紫晶戒指",
+          "image": "https://poe2ggg.com/picture/originalsin.png"
+        },
+        {
+          "name": "力抗黑暗时迭\n鑽石",
+          "image": "https://poe2ggg.com/picture/sanctumjewel.png"
+        },
+        {
+          "name": "蛇巢\n珍珠戒指",
+          "image": "https://poe2ggg.com/picture/snakepit.png"
+        },
+        {
+          "name": "斧頭之隕\n白銀護符",
+          "image": "https://poe2ggg.com/picture/silveruniquecharm.webp"
+        },
+        {
+          "name": "五芒屏障\n黑鋼塔盾",
+          "image": "https://poe2ggg.com/picture/chernobogspillar.webp"
+        },
+        {
+          "name": "岡姆的壯志\n征服者鎧甲",
+          "image": "https://poe2ggg.com/picture/kaomsheart.png"
+        },
+        {
+          "name": "為了烏托邦 岩石護符",
+          "image": "https://poe2ggg.com/picture/stoneuniquecharm.png"
+        },
+        {
+          "name": "天堂異象 先行者碑牌",
+          "image": "https://poe2ggg.com/picture/precursortabletgenericunique3.webp"
+        },
+        {
+          "name": "獻祭之心 神聖法器",
+          "image": "https://poe2ggg.com/picture/rathpithglobe.png"
+        },
+        {
+          "name": "均衡之符\n恆星項鍊",
+          "image": "https://poe2ggg.com/picture/astramentis.png"
+        },
+        {
+          "name": "巨光谱\n翠绿碧云",
+          "image": "https://poe2ggg.com/picture/grandspectrum_emerald.webp"
+        },
+        {
+          "name": "夢語之痕\n藍玉戒指",
+          "image": "https://poe2ggg.com/picture/dreamfragments.png"
+        },
+        {
+          "name": "英雄悲剧\n永恆珠宝",
+          "image": "https://poe2ggg.com/picture/expeditionjewel.png"
+        },
+        {
+          "name": "無盡之衣\n服裝",
+          "image": "https://poe2ggg.com/picture/tabularasa.webp"
+        },
+        {
+          "name": "馬雷葛蘿的血染手套\n精良護腕",
+          "image": "https://poe2ggg.com/picture/maligarosvirtuosity.png"
+        },
+        {
+          "name": "災難臨頭\n英雄護甲",
+          "image": "https://poe2ggg.com/picture/thecomingcalamity.webp"
+        },
+        {
+          "name": "信仰的自由\n祭祀碑牌",
+          "image": "https://poe2ggg.com/picture/precursortabletritualunique1.webp"
+        },
+        {
+          "name": "極地之嗥\n裝甲便帽",
+          "image": "https://poe2ggg.com/picture/alphashowl.png"
+        },
+        {
+          "name": "降伏\n岩石塔盾",
+          "image": "https://poe2ggg.com/picture/thesurrender.png"
+        },
+        {
+          "name": "怨恨鍛造\n鑄模長手套",
+          "image": "https://poe2ggg.com/picture/hateforge.png"
+        }
+      ]
+    },
+    "SS": {
+      "count": 26,
+      "description": "高价值传奇（20-100崇高石)",
+      "items": [
+        {
+          "name": "宮廷亂事 虹吸法杖",
+          "image": "https://poe2ggg.com/picture/courtlydiscord.webp"
+        },
+        {
+          "name": "踐踏之鞋\n鑲邊脛甲",
+          "image": "https://poe2ggg.com/picture/trampletoe.png"
+        },
+        {
+          "name": "冰靈之吼\n寬頭箭袋",
+          "image": "https://poe2ggg.com/picture/asphyxiaswrath.png"
+        },
+        {
+          "name": "滅世\n合成弓",
+          "image": "https://poe2ggg.com/picture/doomfletch.png"
+        },
+        {
+          "name": "爾奇的巨靈之錘 圖騰巨棍棒",
+          "image": "https://poe2ggg.com/picture/MarohiErqi.png"
+        },
+        {
+          "name": "信仰之錘\n巨型重錘",
+          "image": "https://poe2ggg.com/picture/hammerofthechurch.webp"
+        },
+        {
+          "name": "顫慄之鋼\n尖頂巨盔",
+          "image": "https://poe2ggg.com/picture/thrillsteel.png"
+        },
+        {
+          "name": "勝者之冠\n鍛鐵之冠",
+          "image": "https://poe2ggg.com/picture/crownofthevictor.png"
+        },
+        {
+          "name": "融解漩渦\n終極魔力藥劑",
+          "image": "https://poe2ggg.com/picture/meltingmaelstrom.png"
+        },
+        {
+          "name": "祭禮之雨\n裝飾之盔",
+          "image": "https://poe2ggg.com/picture/bringerofrain.png"
+        },
+        {
+          "name": "鬧鬼\n殘破長袍",
+          "image": "https://poe2ggg.com/picture/ghostwrithe.png"
+        },
+        {
+          "name": "沙瀑面紗\n鎖鍊頭冠",
+          "image": "https://poe2ggg.com/picture/sandstormvisage.png"
+        },
+        {
+          "name": "限制之令 毒蛇便帽",
+          "image": "https://poe2ggg.com/picture/constrictingcommand.png"
+        },
+        {
+          "name": "里歐波德的掌聲\n刺繡手套",
+          "image": "https://poe2ggg.com/picture/leopoldsapplause.png"
+        },
+        {
+          "name": "沉默之雷\n磨難棍棒",
+          "image": "https://poe2ggg.com/picture/mjolner.webp"
+        },
+        {
+          "name": "議會之心 死亡之面",
+          "image": "https://poe2ggg.com/picture/mindofthecouncil.png"
+        },
+        {
+          "name": "冰點低語 Permafrost Staff",
+          "image": "https://poe2ggg.com/picture/whisperingice.png"
+        },
+        {
+          "name": "磨難之軛\n血石項鍊",
+          "image": "https://poe2ggg.com/picture/yokeofsuffering.png"
+        },
+        {
+          "name": "宏偉設計 蒼涼十字弓",
+          "image": "https://poe2ggg.com/picture/thegranddesign.png"
+        },
+        {
+          "name": "元素的庇護\n宗派紋章盾",
+          "image": "https://poe2ggg.com/picture/prismguardian.webp"
+        },
+        {
+          "name": "拒絕命運\n翠玉護身符",
+          "image": "https://poe2ggg.com/picture/defianceofdestiny.png"
+        },
+        {
+          "name": "烏勒爾之骨\n格子便鞋",
+          "image": "https://poe2ggg.com/picture/bonesofullr.png"
+        },
+        {
+          "name": "浩劫種子\n青金石戒指",
+          "image": "https://poe2ggg.com/picture/seedofcataclysm.png"
+        },
+        {
+          "name": "Cadiro's Gambit 灌注箭袋",
+          "image": "https://poe2ggg.com/picture/perandusturnstile.png"
+        },
+        {
+          "name": "Nascent Hope\n解凍護符",
+          "image": "https://poe2ggg.com/picture/thawinguniquecharm.png"
+        },
+        {
+          "name": "轟天雷 實用裹手",
+          "image": "https://poe2ggg.com/picture/Thunderfist.png"
+        }
+      ]
+    },
+    "S": {
+      "count": 67,
+      "description": "中等价值传奇（1-20崇高石)",
+      "items": [
+        {
+          "name": "瘟疫之指\n紗布裹手",
+          "image": "https://poe2ggg.com/picture/plaguefinger.png"
+        },
+        {
+          "name": "科那索姆\n沉重之冠",
+          "image": "https://poe2ggg.com/picture/cornathaum.png"
+        },
+        {
+          "name": "天銀\n羽翅長鋒",
+          "image": "https://poe2ggg.com/picture/skysliver.webp"
+        },
+        {
+          "name": "夜幕\n殉難之冠",
+          "image": "https://poe2ggg.com/picture/veilofthenight.png"
+        },
+        {
+          "name": "苦行之履\n裹腳便鞋",
+          "image": "https://poe2ggg.com/picture/wanderlust.png"
+        },
+        {
+          "name": "Forsaken Bangle\n紫晶護符",
+          "image": "https://poe2ggg.com/picture/chaosuniquecharm.png"
+        },
+        {
+          "name": "幽墓束縛\n繩索腕帶",
+          "image": "https://poe2ggg.com/picture/gravebind.png"
+        },
+        {
+          "name": "浮游石\n黃玉戒指",
+          "image": "https://poe2ggg.com/picture/stoneofondar.png"
+        },
+        {
+          "name": "神聖殿堂\n烏鴉披肩",
+          "image": "https://poe2ggg.com/picture/sacrosanctum.png"
+        },
+        {
+          "name": "米立斯之妻\n隱蔽兜帽",
+          "image": "https://poe2ggg.com/picture/helmetdex01.png"
+        },
+        {
+          "name": "惡風足跡\n羽毛便鞋",
+          "image": "https://poe2ggg.com/picture/windscream.png"
+        },
+        {
+          "name": "薛朗的背包\n精良腰帶",
+          "image": "https://poe2ggg.com/picture/shavronnessatchel.png"
+        },
+        {
+          "name": "地印之環\n瑪格思頭冠",
+          "image": "https://poe2ggg.com/picture/indigon.png"
+        },
+        {
+          "name": "狩獵季節\n總督的先行者碑牌",
+          "image": "https://poe2ggg.com/picture/precursortabletoverseerunique1.webp"
+        },
+        {
+          "name": "混沌一瞥\n部落之面",
+          "image": "https://poe2ggg.com/picture/glimpseofchaos.png"
+        },
+        {
+          "name": "西里的戰衣 裝甲背心",
+          "image": "https://poe2ggg.com/picture/hyrrisire.png"
+        },
+        {
+          "name": "銀河眾星\n诅咒之锤",
+          "image": "https://poe2ggg.com/picture/nebuloch.png"
+        },
+        {
+          "name": "黑辮\n毛皮鎧甲",
+          "image": "https://poe2ggg.com/picture/blackbraid.png"
+        },
+        {
+          "name": "The Black Cat\n接地護符",
+          "image": "https://poe2ggg.com/picture/groundinguniquecharm.png"
+        },
+        {
+          "name": "獅眼的戰弓 重弓",
+          "image": "https://poe2ggg.com/picture/lioneyesglare.png"
+        },
+        {
+          "name": "賽塔的長鋒\n鉤刺長鋒",
+          "image": "https://poe2ggg.com/picture/saithasspear.png"
+        },
+        {
+          "name": "艾瑞斯凡恩之翼\n拋光護手",
+          "image": "https://poe2ggg.com/picture/aerisvaneswings.png"
+        },
+        {
+          "name": "斯佛林\n磨煉塔盾",
+          "image": "https://poe2ggg.com/picture/svalinn.png"
+        },
+        {
+          "name": "敬重絲綢\n啟蒙長袍",
+          "image": "https://poe2ggg.com/picture/silksofveneration.png"
+        },
+        {
+          "name": "務實主義\n探索者護甲",
+          "image": "https://poe2ggg.com/picture/pragmatism.png"
+        },
+        {
+          "name": "禁語\n翠玉頭冠",
+          "image": "https://poe2ggg.com/picture/scoldsbridle.png"
+        },
+        {
+          "name": "雷姆諾的奪命樂具\n橡木巨錘",
+          "image": "https://poe2ggg.com/picture/hrimnorshymn.png"
+        },
+        {
+          "name": "火焰之花\n日耀項鍊",
+          "image": "https://poe2ggg.com/picture/fireflower.png"
+        },
+        {
+          "name": "殘酷塑像\n靈鹿法器",
+          "image": "https://poe2ggg.com/picture/effigyofcruelty.png"
+        },
+        {
+          "name": "破浪者\n尖銳重錘",
+          "image": "https://poe2ggg.com/picture/tidebreaker.png"
+        },
+        {
+          "name": "崩塌的地平線\n蠕蟲細杖",
+          "image": "https://poe2ggg.com/picture/collapsinghorizon.png"
+        },
+        {
+          "name": "竊罪\n綠寶石戒指",
+          "image": "https://poe2ggg.com/picture/thiefstorment.png"
+        },
+        {
+          "name": "夏烏拉之眼\n帝金護身符",
+          "image": "https://poe2ggg.com/picture/eyeofchayula.png"
+        },
+        {
+          "name": "無與倫比\n宏偉手鐲",
+          "image": "https://poe2ggg.com/picture/sineaequo.png"
+        },
+        {
+          "name": "紅刃旗幟\n紋章塔盾",
+          "image": "https://poe2ggg.com/picture/redbladebanner.png"
+        },
+        {
+          "name": "覆滅之兆\n牢固護腿",
+          "image": "https://poe2ggg.com/picture/wakeofdestruction.png"
+        },
+        {
+          "name": "驟雨之弦\n短弓",
+          "image": "https://poe2ggg.com/picture/quillrain.png"
+        },
+        {
+          "name": "寒焰\n天鵝絨便帽",
+          "image": "https://poe2ggg.com/picture/heatshiver.png"
+        },
+        {
+          "name": "血誓\n祭壇長袍",
+          "image": "https://poe2ggg.com/picture/thecovenant.png"
+        },
+        {
+          "name": "屠戮之心\n琥珀護身符",
+          "image": "https://poe2ggg.com/picture/carnageheart.png"
+        },
+        {
+          "name": "烈日碎片\n排列轻盾",
+          "image": "https://poe2ggg.com/picture/sunsplinter.png"
+        },
+        {
+          "name": "灰製\n邊緣之盔",
+          "image": "https://poe2ggg.com/picture/greymake.png"
+        },
+        {
+          "name": "堅銅戰罩\n冠軍胸甲",
+          "image": "https://poe2ggg.com/picture/brassdome.png"
+        },
+        {
+          "name": "重擊之錘\n崩毀重錘",
+          "image": "https://poe2ggg.com/picture/quecholli.png"
+        },
+        {
+          "name": "致命一擊\n雙層護手",
+          "image": "https://poe2ggg.com/picture/deathblow.png"
+        },
+        {
+          "name": "占血之面\n護臉之面",
+          "image": "https://poe2ggg.com/picture/phantomblood.png"
+        },
+        {
+          "name": "金縷帽\n毛氈便帽",
+          "image": "https://poe2ggg.com/picture/goldrim.png"
+        },
+        {
+          "name": "精華收割器\n隱秘裹手",
+          "image": "https://poe2ggg.com/picture/essentiasanguis.png"
+        },
+        {
+          "name": "見證群星\n華麗之錘",
+          "image": "https://poe2ggg.com/picture/seeingstars.png"
+        },
+        {
+          "name": "狐毛鎧\n襯墊背心",
+          "image": "https://poe2ggg.com/picture/foxform.png"
+        },
+        {
+          "name": "夸特之帶\n蛇鱗外套",
+          "image": "https://poe2ggg.com/picture/quatlsmolt.png"
+        },
+        {
+          "name": "森林之后\n走私者外套",
+          "image": "https://poe2ggg.com/picture/queenoftheforest.png"
+        },
+        {
+          "name": "智行之手\n盤繞裹手",
+          "image": "https://poe2ggg.com/picture/handofwisdomandaction.png"
+        },
+        {
+          "name": "壁壘猛禽\n緊繃十字弓",
+          "image": "https://poe2ggg.com/picture/rampartraptor.png"
+        },
+        {
+          "name": "卡斯普里意志 刺客裝束",
+          "image": "https://poe2ggg.com/picture/CosprisWill.png"
+        },
+        {
+          "name": "暗影重擔\n鳴響長杖",
+          "image": "https://poe2ggg.com/picture/burdenofshadows.png"
+        },
+        {
+          "name": "奧敦塑像\n赤紅項鍊",
+          "image": "https://poe2ggg.com/picture/idolofuldurn.png"
+        },
+        {
+          "name": "惡縫之面\n羽毛頭冠",
+          "image": "https://poe2ggg.com/picture/maskofthestitcheddemon.png"
+        },
+        {
+          "name": "貪慾之記\n金光戒指",
+          "image": "https://poe2ggg.com/picture/andvarius.png"
+        },
+        {
+          "name": "唯我論\n宏偉面紗",
+          "image": "https://poe2ggg.com/picture/solusipse.png"
+        },
+        {
+          "name": "怒火之塔 螺旋長鋒",
+          "image": "https://poe2ggg.com/picture/spireofire.png"
+        },
+        {
+          "name": "瑞斯拉薩之纏\n華麗腰帶",
+          "image": "https://poe2ggg.com/picture/ryslathascoil.png"
+        },
+        {
+          "name": "晨曦之擁\n朝聖者法衣",
+          "image": "https://poe2ggg.com/picture/enfoldingdawn.png"
+        },
+        {
+          "name": "樹木之指\n鉚接長手套",
+          "image": "https://poe2ggg.com/picture/treefingers.png"
+        },
+        {
+          "name": "澤菲披肩\n投機者外衣",
+          "image": "https://poe2ggg.com/picture/zerphisserape.png"
+        },
+        {
+          "name": "壕溝之音\n鈍釘木棒",
+          "image": "https://poe2ggg.com/picture/trenchtimbre.png"
+        },
+        {
+          "name": "陰暗通道 劇毒箭袋",
+          "image": "https://poe2ggg.com/picture/murkshaft.png"
+        }
+      ]
+    },
+    "D": {
+      "count": 200,
+      "description": "低价值传奇（1崇高石以下)",
+      "items": [
+        {
+          "name": "冥使之琴\n雙弦弓",
+          "image": "https://poe2ggg.com/picture/deathsharp.png"
+        },
+        {
+          "name": "魔暴之痕\n盲信之弓",
+          "image": "https://poe2ggg.com/picture/voltaxicrift.png"
+        },
+        {
+          "name": "狼蛛\n壁壘塔盾",
+          "image": "https://poe2ggg.com/picture/lycosa.png"
+        },
+        {
+          "name": "Sanguis Heroum\n止血護符",
+          "image": "https://poe2ggg.com/picture/staunchinguniquecharm.png"
+        },
+        {
+          "name": "腦亂者\n鑲釘巨棍棒",
+          "image": "https://poe2ggg.com/picture/brainrattler.png"
+        },
+        {
+          "name": "特沙波卡爾之慾\n還願之衣",
+          "image": "https://poe2ggg.com/picture/tetzlapokalsdesire.png"
+        },
+        {
+          "name": "骷髏馬克的掌握 深淵之記",
+          "image": "https://poe2ggg.com/picture/TokenOfPassage01.png"
+        },
+        {
+          "name": "咒刻者\n刺鼻法杖",
+          "image": "https://poe2ggg.com/picture/clawmark.png"
+        },
+        {
+          "name": "悲運之縛\n陳舊腕帶",
+          "image": "https://poe2ggg.com/picture/shacklesofthewretched.png"
+        },
+        {
+          "name": "和平使者藥水\n陶罐聖物",
+          "image": "https://poe2ggg.com/picture/relicunique1x3.png"
+        },
+        {
+          "name": "雷語 先祖鎖甲",
+          "image": "https://poe2ggg.com/picture/LightningCoil.png"
+        },
+        {
+          "name": "紅焰導體\n隱者裝束",
+          "image": "https://poe2ggg.com/picture/redflareconduit.png"
+        },
+        {
+          "name": "Arakaali's Gift\n解毒護符",
+          "image": "https://poe2ggg.com/picture/antidoteuniquecharm.png"
+        },
+        {
+          "name": "商人之手 砲火弓",
+          "image": "https://poe2ggg.com/picture/DealersHand.png"
+        },
+        {
+          "name": "暗暮守夜\n灰燼長杖",
+          "image": "https://poe2ggg.com/picture/duskvigil.png"
+        },
+        {
+          "name": "生機之記\n調和法杖",
+          "image": "https://poe2ggg.com/picture/lifesprig.png"
+        },
+        {
+          "name": "恩吉爾的和諧\n蒼藍項鍊",
+          "image": "https://poe2ggg.com/picture/ungilsharmony.png"
+        },
+        {
+          "name": "通往天堂之窗\n障壁塔盾",
+          "image": "https://poe2ggg.com/picture/windowtoparadise.png"
+        },
+        {
+          "name": "艾雅面紗\n串珠頭環",
+          "image": "https://poe2ggg.com/picture/visageofayah.png"
+        },
+        {
+          "name": "神諭\n家徽紋章盾",
+          "image": "https://poe2ggg.com/picture/alkemeira.png"
+        },
+        {
+          "name": "寒鋒之衛\n鈍箭袋",
+          "image": "https://poe2ggg.com/picture/rearguard.png"
+        },
+        {
+          "name": "驚懼之拳\n加固長手套",
+          "image": "https://poe2ggg.com/picture/dreadfist.png"
+        },
+        {
+          "name": "亡者披肩\n骸骨之衣",
+          "image": "https://poe2ggg.com/picture/necromantle.png"
+        },
+        {
+          "name": "血色聖者\n骸骨法杖",
+          "image": "https://poe2ggg.com/picture/sanguinediviner.png"
+        },
+        {
+          "name": "暗雷\n加固鎧靴",
+          "image": "https://poe2ggg.com/picture/darkrayvectors.png"
+        },
+        {
+          "name": "末日之門\n加固塔盾",
+          "image": "https://poe2ggg.com/picture/doomgate.png"
+        },
+        {
+          "name": "被圍攻的瓦爾克拉斯\n裂痕碑牌",
+          "image": "https://poe2ggg.com/picture/precursortabletbreachunique1.png"
+        },
+        {
+          "name": "無盡之距\n青銅脛甲",
+          "image": "https://poe2ggg.com/picture/theinfinitepursuit.png"
+        },
+        {
+          "name": "腥紅外衣\n鎖鍊鎖甲",
+          "image": "https://poe2ggg.com/picture/coatofred.png"
+        },
+        {
+          "name": "多變之星\n教士法衣",
+          "image": "https://poe2ggg.com/picture/mutablestar.png"
+        },
+        {
+          "name": "草民之擁\n斗篷鎖甲",
+          "image": "https://poe2ggg.com/picture/pariahsembrace.png"
+        },
+        {
+          "name": "刺殺\n緊閉之盔",
+          "image": "https://poe2ggg.com/picture/assailum.png"
+        },
+        {
+          "name": "漆黑徽章\n海盜便帽",
+          "image": "https://poe2ggg.com/picture/theblackcrest.png"
+        },
+        {
+          "name": "香克戈涅 遮蓋鎧靴",
+          "image": "https://poe2ggg.com/picture/Shankgonne.png"
+        },
+        {
+          "name": "微笑騎士\n斗篷之盔",
+          "image": "https://poe2ggg.com/picture/thesmilingknight.png"
+        },
+        {
+          "name": "摩蹉\n新月細杖",
+          "image": "https://poe2ggg.com/picture/matsya.png"
+        },
+        {
+          "name": "羽毛堡壘\n新月圓盾",
+          "image": "https://poe2ggg.com/picture/featheredfortress.png"
+        },
+        {
+          "name": "鰥寡之托\n粗製弓",
+          "image": "https://poe2ggg.com/picture/widowhail.png"
+        },
+        {
+          "name": "永恆火花\n水晶法器",
+          "image": "https://poe2ggg.com/picture/eternalspark.png"
+        },
+        {
+          "name": "殞皇之冠\n教徒之冠",
+          "image": "https://poe2ggg.com/picture/crownofthepaleking.png"
+        },
+        {
+          "name": "空洞怒吼\n教徒巨錘",
+          "image": "https://poe2ggg.com/picture/theemptyroar.png"
+        },
+        {
+          "name": "蒼空 譫妄碑牌",
+          "image": "https://poe2ggg.com/picture/precursortabletdeliriumunique1.webp"
+        },
+        {
+          "name": "寶石之源\n雙層腰帶",
+          "image": "https://poe2ggg.com/picture/twinclasp.png"
+        },
+        {
+          "name": "貝伊拉的悲痛\n滅火護符",
+          "image": "https://poe2ggg.com/picture/dousinguniquecharm.png"
+        },
+        {
+          "name": "雙重視界 雙生十字弓",
+          "image": "https://poe2ggg.com/picture/DoubleVision.png"
+        },
+        {
+          "name": "暮光長袍\n元素使長袍",
+          "image": "https://poe2ggg.com/picture/gloamgown.png"
+        },
+        {
+          "name": "喪鐘\n菁英巨盔",
+          "image": "https://poe2ggg.com/picture/deidbell.png"
+        },
+        {
+          "name": "薩費爾的智慧\n徽印紋章盾",
+          "image": "https://poe2ggg.com/picture/saffelsframe.png"
+        },
+        {
+          "name": "豪賭\n浮雕長靴",
+          "image": "https://poe2ggg.com/picture/gamblesprint.png"
+        },
+        {
+          "name": "腐肉呼喚\n紋刻法器",
+          "image": "https://poe2ggg.com/picture/carrioncall.png"
+        },
+        {
+          "name": "時間之遺\n探險碑牌",
+          "image": "https://poe2ggg.com/picture/precursortabletexpeditionunique1.png"
+        },
+        {
+          "name": "苦心花\n羽毛長袍",
+          "image": "https://poe2ggg.com/picture/darkwoodperianth.png"
+        },
+        {
+          "name": "獵豬\n墮落巨棍棒",
+          "image": "https://poe2ggg.com/picture/hoghunt.png"
+        },
+        {
+          "name": "血償\n兇猛巨盔",
+          "image": "https://poe2ggg.com/picture/bloodprice.png"
+        },
+        {
+          "name": "黑炎之芒\n火焰箭袋",
+          "image": "https://poe2ggg.com/picture/blackgleam.png"
+        },
+        {
+          "name": "凜冬之握\n穩固護腕",
+          "image": "https://poe2ggg.com/picture/gripofwinter.png"
+        },
+        {
+          "name": "崔非那\n鍛造重錘",
+          "image": "https://poe2ggg.com/picture/trephina.png"
+        },
+        {
+          "name": "縛舌\n叉狀長鋒",
+          "image": "https://poe2ggg.com/picture/tangletongue.png"
+        },
+        {
+          "name": "皇家衛甲\n連身鎧甲",
+          "image": "https://poe2ggg.com/picture/kingsguard.png"
+        },
+        {
+          "name": "未知物品",
+          "image": "https://poe2ggg.com/picture/logo.png"
+        },
+        {
+          "name": "塔林的顫慄之語\n極寒長杖",
+          "image": "https://poe2ggg.com/picture/tarynsshiver.png"
+        },
+        {
+          "name": "緋紅訂製服\n鍍金法衣",
+          "image": "https://poe2ggg.com/picture/coutureofcrimson.png"
+        },
+        {
+          "name": "阿茲里的蔑視\n黃金頭環",
+          "image": "https://poe2ggg.com/picture/atzirisdisdain.png"
+        },
+        {
+          "name": "藍焰護腕\n金鑄腕帶",
+          "image": "https://poe2ggg.com/picture/sunconstrictor.png"
+        },
+        {
+          "name": "哨兵\n歌德細杖",
+          "image": "https://poe2ggg.com/picture/thesentry.png"
+        },
+        {
+          "name": "源於永恆\n宏偉腿甲",
+          "image": "https://poe2ggg.com/picture/abaeterno.png"
+        },
+        {
+          "name": "不敗亡者\n宏偉華服",
+          "image": "https://poe2ggg.com/picture/moriorinvictus_m.png"
+        },
+        {
+          "name": "埃里安的鵝卵石\n警惕之盔",
+          "image": "https://poe2ggg.com/picture/helmetstrdex02.png"
+        },
+        {
+          "name": "蘿拉塔裂片\n硬木長鋒",
+          "image": "https://poe2ggg.com/picture/splinteroflorrata.png"
+        },
+        {
+          "name": "阿瓦爾之輪\n硬木圓盾",
+          "image": "https://poe2ggg.com/picture/arvilswheel.png"
+        },
+        {
+          "name": "衛道之袍\n禍害之衣",
+          "image": "https://poe2ggg.com/picture/cloakofdefiance.png"
+        },
+        {
+          "name": "埃米蘭之裙\n隱士裝束",
+          "image": "https://poe2ggg.com/picture/apronofemiran.png"
+        },
+        {
+          "name": "聖潔面具\n粗製之面",
+          "image": "https://poe2ggg.com/picture/maskofthehollow.png"
+        },
+        {
+          "name": "黑色之疑\n咒術師長袍",
+          "image": "https://poe2ggg.com/picture/theblackdoubt.png"
+        },
+        {
+          "name": "共鳴之面\n風帽之面",
+          "image": "https://poe2ggg.com/picture/leercast.png"
+        },
+        {
+          "name": "銅鬚\n犄角之冠",
+          "image": "https://poe2ggg.com/picture/bronzebeard.png"
+        },
+        {
+          "name": "愛勒弗\n獵者之兜",
+          "image": "https://poe2ggg.com/picture/elevore.png"
+        },
+        {
+          "name": "動力圖樣\n狩獵輕鞋",
+          "image": "https://poe2ggg.com/picture/powertread.png"
+        },
+        {
+          "name": "鏈鎖之刺\n狩獵長鋒",
+          "image": "https://poe2ggg.com/picture/chainsting.png"
+        },
+        {
+          "name": "縫魔\n精妙手套",
+          "image": "https://poe2ggg.com/picture/demonstitcher.png"
+        },
+        {
+          "name": "鮮血屏障\n鍛鐵轻盾",
+          "image": "https://poe2ggg.com/picture/bloodbarrier.png"
+        },
+        {
+          "name": "埃狄恩的曲牙\n鍛鐵胸甲",
+          "image": "https://poe2ggg.com/picture/edyrnstusks.png"
+        },
+        {
+          "name": "屍骨之靴\n鐵鍛脛甲",
+          "image": "https://poe2ggg.com/picture/corpsewade.png"
+        },
+        {
+          "name": "珍貴苦痛\n鍛鐵戒指",
+          "image": "https://poe2ggg.com/picture/prizedpain.png"
+        },
+        {
+          "name": "福爾的戰鎧\n鐵甲法衣",
+          "image": "https://poe2ggg.com/picture/vollsprotector.png"
+        },
+        {
+          "name": "暴政之握\n鐵木長鋒",
+          "image": "https://poe2ggg.com/picture/armslength.png"
+        },
+        {
+          "name": "奇多可之流\n寶石手套",
+          "image": "https://poe2ggg.com/picture/garukscurrent.png"
+        },
+        {
+          "name": "阿杜拉之冠\n響聲紋章盾",
+          "image": "https://poe2ggg.com/picture/crestofardura.png"
+        },
+        {
+          "name": "祈雨禱言\n凱斯之衣",
+          "image": "https://poe2ggg.com/picture/prayersforrain.png"
+        },
+        {
+          "name": "寡婦統治\n騎士護甲",
+          "image": "https://poe2ggg.com/picture/widowsreign.png"
+        },
+        {
+          "name": "聖光哀痛\n綁帶兜帽",
+          "image": "https://poe2ggg.com/picture/radiantgrief.png"
+        },
+        {
+          "name": "薔薇眼罩\n飾帶長靴",
+          "image": "https://poe2ggg.com/picture/briarpatch.png"
+        },
+        {
+          "name": "拉茲瓦的靈石\n海玉護身符",
+          "image": "https://poe2ggg.com/picture/stoneoflazhwar.png"
+        },
+        {
+          "name": "富貴之運\n層板護手",
+          "image": "https://poe2ggg.com/picture/aurseize.png"
+        },
+        {
+          "name": "忠誠之錘\n麻木巨錘",
+          "image": "https://poe2ggg.com/picture/choberchaber.png"
+        },
+        {
+          "name": "唐克哈特\n皮革轻盾",
+          "image": "https://poe2ggg.com/picture/dunkelhalt.png"
+        },
+        {
+          "name": "鬃豬\n皮革背心",
+          "image": "https://poe2ggg.com/picture/bristleboar.png"
+        },
+        {
+          "name": "斯塔空加之首\n皮革兜帽",
+          "image": "https://poe2ggg.com/picture/starkonjashead.png"
+        },
+        {
+          "name": "不朽繫命 麻布腰帶",
+          "image": "https://poe2ggg.com/picture/UmbilicusImmortalis.png"
+        },
+        {
+          "name": "掃興之人\n麻布裹手",
+          "image": "https://poe2ggg.com/picture/killjoy.png"
+        },
+        {
+          "name": "突襲\n蜥蜴鱗長靴",
+          "image": "https://poe2ggg.com/picture/bushwack.png"
+        },
+        {
+          "name": "靈魂束縛\n長腰帶",
+          "image": "https://poe2ggg.com/picture/soultether.png"
+        },
+        {
+          "name": "囚神杵\n加長細杖",
+          "image": "https://poe2ggg.com/picture/pillarofthecagedgod.png"
+        },
+        {
+          "name": "弱化圓飾\n月神項鍊",
+          "image": "https://poe2ggg.com/picture/rondeloffragility.png"
+        },
+        {
+          "name": "懦夫的遺產\n鎖甲腰帶",
+          "image": "https://poe2ggg.com/picture/cowardslegacy.png"
+        },
+        {
+          "name": "漂泊騎士\n鎖甲鎧靴",
+          "image": "https://poe2ggg.com/picture/knighterrant.png"
+        },
+        {
+          "name": "冰息\n鎖甲法衣",
+          "image": "https://poe2ggg.com/picture/icetomb.png"
+        },
+        {
+          "name": "迷霧低語者\n臨時十字弓",
+          "image": "https://poe2ggg.com/picture/mistwhisper.png"
+        },
+        {
+          "name": "錫耶拉的遺產\n修士裝束",
+          "image": "https://poe2ggg.com/picture/mutewindsail.png"
+        },
+        {
+          "name": "泰坦腐化重騎兵\n馬拉克斯胸甲",
+          "image": "https://poe2ggg.com/picture/titanrotcataphract.png"
+        },
+        {
+          "name": "瑪哈薩多的陰謀\n預兆紋章盾",
+          "image": "https://poe2ggg.com/picture/mahuxotlsmachination.png"
+        },
+        {
+          "name": "力量水晶塔\n徵兆權杖",
+          "image": "https://poe2ggg.com/picture/fontofpower.png"
+        },
+        {
+          "name": "凱爾捷拉之弧\n華麗轻盾",
+          "image": "https://poe2ggg.com/picture/calgyrasarc.png"
+        },
+        {
+          "name": "狼之禍\n彩繪塔盾",
+          "image": "https://poe2ggg.com/picture/wulfsbane.png"
+        },
+        {
+          "name": "拂燼\n追獵者外套",
+          "image": "https://poe2ggg.com/picture/ashrend.png"
+        },
+        {
+          "name": "夜鱗\n海靈鱗手套",
+          "image": "https://poe2ggg.com/picture/nightscale.png"
+        },
+        {
+          "name": "血肉束腰\n板甲腰帶",
+          "image": "https://poe2ggg.com/picture/goregirdle.png"
+        },
+        {
+          "name": "瓦拉庫之惡\n鎧甲護手",
+          "image": "https://poe2ggg.com/picture/valakosvice.png"
+        },
+        {
+          "name": "隆德爾．德．艾佐\n鋼板轻盾",
+          "image": "https://poe2ggg.com/picture/rondeldeezo.webp"
+        },
+        {
+          "name": "兀鳴\n鎧甲之衣",
+          "image": "https://poe2ggg.com/picture/vismortis.png"
+        },
+        {
+          "name": "神賜\n三相戒指",
+          "image": "https://poe2ggg.com/picture/giftsfromabove.png"
+        },
+        {
+          "name": "熾炎之使\n炎植長杖",
+          "image": "https://poe2ggg.com/picture/searingtouch.png"
+        },
+        {
+          "name": "無畏戰士\n俠客鎧甲",
+          "image": "https://poe2ggg.com/picture/theroadwarrior.png"
+        },
+        {
+          "name": "黑暗玷汙者\n雜響權杖",
+          "image": "https://poe2ggg.com/picture/darkdefiler.png"
+        },
+        {
+          "name": "未誕生的巫妖 貪婪長杖",
+          "image": "https://poe2ggg.com/picture/KulemaksBirth.webp"
+        },
+        {
+          "name": "午夜護鏈\n生皮腰帶",
+          "image": "https://poe2ggg.com/picture/midnightbraid.png"
+        },
+        {
+          "name": "裂心\n反曲弓",
+          "image": "https://poe2ggg.com/picture/splinterheart.png"
+        },
+        {
+          "name": "荒途\n恐喙鳥皮外套",
+          "image": "https://poe2ggg.com/picture/briskwrap.png"
+        },
+        {
+          "name": "冰霜之鏡 脊狀輕盾",
+          "image": "https://poe2ggg.com/picture/Kaltenhalt.png"
+        },
+        {
+          "name": "雅恩格利佩爾\n環鎖護手",
+          "image": "https://poe2ggg.com/picture/jarngreipr.png"
+        },
+        {
+          "name": "遺塚居民\n盜賊護甲",
+          "image": "https://poe2ggg.com/picture/thebarrowdweller.png"
+        },
+        {
+          "name": "帝國之靴\n粗糙脛甲",
+          "image": "https://poe2ggg.com/picture/legionstride.png"
+        },
+        {
+          "name": "努葛瑪呼之選\n紅玉護符",
+          "image": "https://poe2ggg.com/picture/rubyuniquecharm.png"
+        },
+        {
+          "name": "裂紋怪客\n紅玉戒指",
+          "image": "https://poe2ggg.com/picture/cracklecreep.png"
+        },
+        {
+          "name": "刺棘寶甲\n生鏽胸甲",
+          "image": "https://poe2ggg.com/picture/bramblejack.png"
+        },
+        {
+          "name": "凱林之翼\n鏽蝕巨盔",
+          "image": "https://poe2ggg.com/picture/wingsofcaelyn.png"
+        },
+        {
+          "name": "致命抽取\n聖禮箭袋",
+          "image": "https://poe2ggg.com/picture/thelethaldraw.png"
+        },
+        {
+          "name": "祖靈之約\n獻祭披肩",
+          "image": "https://poe2ggg.com/picture/soulmantle.png"
+        },
+        {
+          "name": "Breath of the Mountains\n藍玉護符",
+          "image": "https://poe2ggg.com/picture/sapphireuniquecharm.png"
+        },
+        {
+          "name": "多里亞尼之型\n鱗片鎖甲",
+          "image": "https://poe2ggg.com/picture/doryanisprototype.png"
+        },
+        {
+          "name": "疫鼠囚籠\n斥侯背心",
+          "image": "https://poe2ggg.com/picture/theratcage.png"
+        },
+        {
+          "name": "流轉的季節\n草紙聖物",
+          "image": "https://poe2ggg.com/picture/relicunique2x1.png"
+        },
+        {
+          "name": "遊手好閒\n分段護腕",
+          "image": "https://poe2ggg.com/picture/idlehands.png"
+        },
+        {
+          "name": "印斯茅斯\n破舊兜帽",
+          "image": "https://poe2ggg.com/picture/innsmouth.png"
+        },
+        {
+          "name": "夢境軀殼\n薩滿披肩",
+          "image": "https://poe2ggg.com/picture/huskofdreams.png"
+        },
+        {
+          "name": "惡劣騎士\n庇護之盔",
+          "image": "https://poe2ggg.com/picture/thevileknight.png"
+        },
+        {
+          "name": "絲綢之沙\n籠罩背心",
+          "image": "https://poe2ggg.com/picture/sandsofsilk.png"
+        },
+        {
+          "name": "橡誓者\n符印紋章盾",
+          "image": "https://poe2ggg.com/picture/oaksworn.png"
+        },
+        {
+          "name": "迴光之跡\n絲綢便鞋",
+          "image": "https://poe2ggg.com/picture/wondertrap.png"
+        },
+        {
+          "name": "霜息\n纖細之錘",
+          "image": "https://poe2ggg.com/picture/frostbreath.png"
+        },
+        {
+          "name": "艾茲麥的榮光\n士兵巨盔",
+          "image": "https://poe2ggg.com/picture/ezomytepeak.png"
+        },
+        {
+          "name": "三龍戰紀\n堅固之面",
+          "image": "https://poe2ggg.com/picture/thethreedragons.png"
+        },
+        {
+          "name": "製燭者\n暗淡手套",
+          "image": "https://poe2ggg.com/picture/candlemaker.png"
+        },
+        {
+          "name": "銀白索恩\n尖刺轻盾",
+          "image": "https://poe2ggg.com/picture/silverthorne.png"
+        },
+        {
+          "name": "蝮吻\n棘刺護腕",
+          "image": "https://poe2ggg.com/picture/snakebite.png"
+        },
+        {
+          "name": "電弧守護者\n魂骨之冠",
+          "image": "https://poe2ggg.com/picture/keeperofthearc.png"
+        },
+        {
+          "name": "捍衛者\n朽木塔盾",
+          "image": "https://poe2ggg.com/picture/dionadair.png"
+        },
+        {
+          "name": "歐伯恩的壁壘\n疊層鎧靴",
+          "image": "https://poe2ggg.com/picture/obernsbastion.png"
+        },
+        {
+          "name": "流浪寶庫\n堅鋼鎧甲",
+          "image": "https://poe2ggg.com/picture/wanderingreliquary.png"
+        },
+        {
+          "name": "納齊爾的審判\n鋼尖細杖",
+          "image": "https://poe2ggg.com/picture/nazirsjudgement.png"
+        },
+        {
+          "name": "德瑞的精神手套\n縫合手套",
+          "image": "https://poe2ggg.com/picture/enrapthands.png"
+        },
+        {
+          "name": "憤怒的誕生\n岩石脛甲",
+          "image": "https://poe2ggg.com/picture/birthoffury.png"
+        },
+        {
+          "name": "閃爍步伐\n乾草便鞋",
+          "image": "https://poe2ggg.com/picture/batedpace.png"
+        },
+        {
+          "name": "伊瑞的栽培\n疾行者背心",
+          "image": "https://poe2ggg.com/picture/yrielsfostering.png"
+        },
+        {
+          "name": "塵土之花\n鑲釘背心",
+          "image": "https://poe2ggg.com/picture/dustbloom.png"
+        },
+        {
+          "name": "北方之爪\n麂皮護腕",
+          "image": "https://poe2ggg.com/picture/northpaw.png"
+        },
+        {
+          "name": "領袖的重擔\n聖經聖物",
+          "image": "https://poe2ggg.com/picture/relicunique3x1.png"
+        },
+        {
+          "name": "意識之緣\n淬鍊長手套",
+          "image": "https://poe2ggg.com/picture/lochtonialcaress.png"
+        },
+        {
+          "name": "沙阿巴\n神殿重錘",
+          "image": "https://poe2ggg.com/picture/shyaba.png"
+        },
+        {
+          "name": "鬼行\n縫紉輕鞋",
+          "image": "https://poe2ggg.com/picture/ghostmarch.png"
+        },
+        {
+          "name": "浪湧塑形器\n潮汐先知披肩",
+          "image": "https://poe2ggg.com/picture/waveshaper.png"
+        },
+        {
+          "name": "帝國之掌\n泰坦長手套",
+          "image": "https://poe2ggg.com/picture/empiresgrasp.png"
+        },
+        {
+          "name": "巨蛇教誨\n音調法器",
+          "image": "https://poe2ggg.com/picture/tonesoffate.png"
+        },
+        {
+          "name": "Valako's Roar\n黃玉護符",
+          "image": "https://poe2ggg.com/picture/topazuniquecharm.png"
+        },
+        {
+          "name": "畫家的侍從\n撕裂手套",
+          "image": "https://poe2ggg.com/picture/paintersservant.png"
+        },
+        {
+          "name": "刺棘之冠\n嫩枝頭環",
+          "image": "https://poe2ggg.com/picture/crownofthorns.png"
+        },
+        {
+          "name": "死亡之聲\n枝條法器",
+          "image": "https://poe2ggg.com/picture/deathrattle.png"
+        },
+        {
+          "name": "獨創\n實用腰帶",
+          "image": "https://poe2ggg.com/picture/widowmaker.png"
+        },
+        {
+          "name": "貪婪之擁\n瓦爾胸甲",
+          "image": "https://poe2ggg.com/picture/greedsembrace.png"
+        },
+        {
+          "name": "鐵握\n流浪者護甲",
+          "image": "https://poe2ggg.com/picture/irongrasp.png"
+        },
+        {
+          "name": "阿札克之瞳\n隱匿之面",
+          "image": "https://poe2ggg.com/picture/balefultemperance.png"
+        },
+        {
+          "name": "甲蟲噬咬\n絲絨輕鞋",
+          "image": "https://poe2ggg.com/picture/chainsofdeshret.png"
+        },
+        {
+          "name": "無法到達\n內臟箭袋",
+          "image": "https://poe2ggg.com/picture/breachquiver.png"
+        },
+        {
+          "name": "鐵騎\n假面之盔",
+          "image": "https://poe2ggg.com/picture/helmetstrdex03.png"
+        },
+        {
+          "name": "艾尼尊的衝鋒\n失衡法杖",
+          "image": "https://poe2ggg.com/picture/enezunscharge.png"
+        },
+        {
+          "name": "地縛者\n電流長杖",
+          "image": "https://poe2ggg.com/picture/earthbound.png"
+        },
+        {
+          "name": "艾普霸權\n巫毒法器",
+          "image": "https://poe2ggg.com/picture/apepssupremacy.png"
+        },
+        {
+          "name": "德瓦塔之風\n戰爭長鋒",
+          "image": "https://poe2ggg.com/picture/daevataswind.png"
+        },
+        {
+          "name": "雕刻苦難\n戰鎬",
+          "image": "https://poe2ggg.com/picture/sculptedsuffering.png"
+        },
+        {
+          "name": "紅日之冕\n戰士巨盔",
+          "image": "https://poe2ggg.com/picture/coronaoftheredsun.png"
+        },
+        {
+          "name": "幽暗之衣\n打蠟外衣",
+          "image": "https://poe2ggg.com/picture/gatheringgloom.png"
+        },
+        {
+          "name": "舞動幻影\n旅人外衣",
+          "image": "https://poe2ggg.com/picture/thedancingmirage.png"
+        },
+        {
+          "name": "吞噬之冠\n枝條頭冠",
+          "image": "https://poe2ggg.com/picture/devouringdiadem.png"
+        },
+        {
+          "name": "邪惡羽毛\n凋零法杖",
+          "image": "https://poe2ggg.com/picture/thewickedquill.png"
+        },
+        {
+          "name": "夜曲\n木頭轻盾",
+          "image": "https://poe2ggg.com/picture/nocturne.png"
+        },
+        {
+          "name": "布林漢的印記\n木製棍棒",
+          "image": "https://poe2ggg.com/picture/brynhandsmark.png"
+        },
+        {
+          "name": "縫紉之光\n編織法器",
+          "image": "https://poe2ggg.com/picture/threadedlight.png"
+        },
+        {
+          "name": "黑陽之冠\n纏繞巨盔",
+          "image": "https://poe2ggg.com/picture/blacksuncrest.png"
+        },
+        {
+          "name": "血棘\n纏繞細杖",
+          "image": "https://poe2ggg.com/picture/thebloodthorn.png"
+        },
+        {
+          "name": "裂舌\n狂熱者之弓",
+          "image": "https://poe2ggg.com/picture/slivertongue.png"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "api": {
+    "base_url": "YOUR_API_BASE_URL_HERE",
+    "announcement_endpoint": "/announcements",
+    "event_endpoint": "/events",
+    "patch_notes_endpoint": "/patch-notes",
+    "job_meta_endpoint": "/jobs/meta",
+    "build_data_endpoint": "/jobs/builds",
+    "api_key": "YOUR_API_KEY_HERE",
+    "timeout": 10
+  },
+  "cache": {
+    "enabled": true,
+    "announcement_ttl": 3600,
+    "event_ttl": 14400,
+    "patch_notes_ttl": 86400
+  },
+  "game": {
+    "current_version": "2.5.0",
+    "max_level": 60
+  },
+  "timezone": "Asia/Shanghai"
+}
